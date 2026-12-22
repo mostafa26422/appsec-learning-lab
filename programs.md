@@ -8,7 +8,7 @@ it names.
 If a programme is not on this page, that means I have not verified it. It does not mean it is
 closed, and it certainly does not mean it is open to me.
 
-## Read this before the table
+## Read this before the list
 
 - **Own account, own identity.** Every submission has to come from an account registered to me, in
   my own name, with my own ID for verification. Testing in someone else's name, or from someone
