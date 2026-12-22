@@ -31,14 +31,18 @@ Sorted for a beginner in Cairo: a published policy, a scope one person can read 
 report route that does not need an invitation, and no queue of researchers who have already found
 everything.
 
-| Programme | Country | Type | Rewards | Policy page |
-| --- | --- | --- | --- | --- |
-| Rabbit (RabbitMart) | Egypt | Bug bounty | Yes, 50 to 2,500 USD by severity | https://www.rabbitmart.com/security/ |
-| Jumia (incl. Jumia Egypt) | Egypt, group-wide | VDP | No, recognition only | https://group.jumia.com/security/ |
-| Noon (incl. noon Egypt) | UAE, Egypt | Disclosure, rewards possible | No published range | https://www.noon.com/egypt-en/security/ |
-| Careem | UAE, Egypt | VDP | No rewards published | https://security.careem.com/guidelines |
-| Alshaya Group | Kuwait, Gulf, Egypt | VDP | No rewards published | https://www.alshaya.com/en/vdp/ |
-| Emirates Group | UAE | VDP | No rewards published | https://hackerone.com/emirates |
+1. **Rabbit (RabbitMart)**, Egypt, bug bounty, 50 to 2,500 USD by severity.
+   https://www.rabbitmart.com/security/
+2. **Jumia**, Egypt and group-wide, VDP, recognition only.
+   https://group.jumia.com/security/
+3. **Noon**, UAE and Egypt, disclosure with rewards possible, no published range.
+   https://www.noon.com/egypt-en/security/
+4. **Careem**, UAE and Egypt, VDP, no rewards published.
+   https://security.careem.com/guidelines
+5. **Alshaya Group**, Kuwait and the Gulf, VDP, no rewards published.
+   https://www.alshaya.com/en/vdp/
+6. **Emirates Group**, UAE, VDP, no rewards published.
+   https://hackerone.com/emirates
 
 ### Rabbit (RabbitMart), Egypt
 
