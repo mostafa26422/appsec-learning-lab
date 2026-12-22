@@ -11,41 +11,18 @@ order, with write-ups, so that when I do open a programme I know what I am looki
 
 ## Where it pays today
 
-### Egypt
+The verified list is in [programs.md](programs.md): six programmes open to new researchers today,
+with the country, whether they pay, the reward range where published, how to report, the KYC
+situation and the exact scope, plus a section on the ones I checked and deliberately left out
+because their policy page is not published.
 
-| Programme | Type | How to reach it | Notes |
-| --- | --- | --- | --- |
-| Rabbit (RabbitMart) | Company-run programme, self-hosted | https://www.rabbitmart.com/security/ , reports to security@rabbitmart.com | Published policy, version 1.0, effective November 2026. Rewards in USD, paid in EGP. Details below. |
-| DragonMeta | Platform, Cairo | LinkedIn: company/dragonmeta | Egypt's first bug bounty platform, founded 2023, Cairo. Runs company programmes and onboards researchers through its LinkedIn presence. I could not verify a public sign-up site in December 2026, so check the current one before relying on it. |
-| Cybertron | Platform, Egypt | LinkedIn: company/cybertroneg | Egyptian bug bounty and vulnerability management platform. Same caveat: no public site I could verify, so confirm before spending time. |
+Every entry there was read on the programme's own policy page on 22 December 2026, not taken from a
+directory.
 
-Rabbit is the most useful one for me right now, because everything is published and specific:
-
-- **Scope**: `*.rabbitmart.com`, `api-prod.rabbitmart.com`, the Rabbit customer app, checkout, cart,
-  coupons and wallet, and cloud weaknesses reachable from those. Staging, payment providers,
-  corporate networks, port scanning, phishing and DoS are explicitly out of scope.
-- **Rewards**: Critical (CVSS 9.0 to 10.0) 1,500 to 2,500 USD. High 750 to 1,000. Medium 150 to 300.
-  Low 50 to 100. Severity is theirs to decide, and a report without clear reproduction steps is not
-  eligible.
-- **Rules**: identify traffic with an `X-Bug-Bounty: <handle>` header, stay at or below 5 requests
-  per second, do not complete real orders or contact riders or customers, delete anything accessed
-  once the report is sent.
-- **Response targets**: acknowledged in 2 business days, triaged in 5, reward decision within 30
-  days of validation. Business days are Sunday to Thursday, Cairo time.
-- **Safe harbour**: they state that research following the policy is authorised and that they will
-  not pursue action under Egypt's Law No. 175 of 2018. That protection depends on following the
-  policy exactly.
-
-### Global
-
-| Platform | URL | Why it is useful |
-| --- | --- | --- |
-| HackerOne | https://www.hackerone.com/ | The largest set of public programmes. Many have no bounty but still triage and give reputation, which is how a first report gets accepted. |
-| Bugcrowd | https://www.bugcrowd.com/ | Similar. Good for public programmes with clear scopes and for Vulnerability Disclosure Programmes (VDPs), which are unpaid but real. |
-| Intigriti | https://www.intigriti.com/ | Strong European programmes, generally less crowded than HackerOne for the same bug class. |
-
-Start with **public** programmes and VDPs. Private invitations come later, usually after a few
-accepted reports.
+The short version: **Rabbit (RabbitMart)** in Egypt is the only programme I could verify that
+publishes actual rewards, and its numbers are concrete (1,500 to 2,500 USD for critical, down to 50
+to 100 for low). The others are VDPs: unpaid, but real triage and real practice, and the right place
+to start because the big platforms do not require identity verification for them.
 
 ## How to enter
 
@@ -155,7 +132,9 @@ Nothing submitted yet.
 - **Stop and report rather than exploit.** If I can read one record, I do not read a thousand.
 - **Delete what I accessed**, as most policies require, and say so in the report.
 - **Do not publish before a fix** and a date agreed with the programme.
-- **Only report from my own accounts**, and never through a proxy that hides who I am.
+- **Only report from my own accounts**, and never through a proxy that hides who I am. Every
+  submission comes from an account registered in my own name, with my own ID for verification. Nobody
+  hunts in my name, and I do not use anyone else's account.
 
 ## Reality check
 

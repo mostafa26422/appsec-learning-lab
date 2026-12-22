@@ -99,5 +99,6 @@ An empty section is not a gap in the writing. It is the honest state of the work
 
 There is a real route from this repo to paid work: bug bounty programmes. It is slow, it is
 competitive, and it takes months of practice before anything pays. I have written down what I
-actually know about it, with the programmes I can verify, in [bounty.md](bounty.md). No promises,
-and no claims about earnings.
+actually know about it in [bounty.md](bounty.md), and the programmes I have verified as open today
+are in [programs.md](programs.md), with their scope, rewards and reporting routes. No promises, and
+no claims about earnings.
