@@ -1,0 +1,22 @@
+# Local practice targets for this repo.
+#
+# Both apps are deliberately vulnerable. They are bound to 127.0.0.1 so they are
+# reachable only from this machine and never from the local network or the internet.
+#
+#   docker compose up -d
+#   docker compose down
+#
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    container_name: lab-juice-shop
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
+
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    container_name: lab-dvwa
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped

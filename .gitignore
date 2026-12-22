@@ -1,0 +1,4 @@
+# Nothing generated belongs in this repo
+*.log
+.env
+.DS_Store
